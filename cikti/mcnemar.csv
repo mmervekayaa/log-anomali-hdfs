@@ -1,0 +1,21 @@
+Tohum,A,B,Yalniz_A_dogru,Yalniz_B_dogru,p
+0,PCA,DeepLog belirteçli,1458,230,5.655101265135408e-196
+0,Isolation Forest,DeepLog belirteçli,318,2023,1.0477616442731198e-271
+0,DeepLog belirteçsiz,DeepLog belirteçli,578,2659,1.2921333132278482e-292
+0,Isolation Forest,PCA,137,3070,0.0
+1,PCA,DeepLog belirteçli,1744,227,1.4683094263598766e-255
+1,Isolation Forest,DeepLog belirteçli,890,1596,2.1636823506487757e-45
+1,DeepLog belirteçsiz,DeepLog belirteçli,1512,2033,2.466078917255904e-18
+1,Isolation Forest,PCA,160,2383,0.0
+2,PCA,DeepLog belirteçli,1483,217,1.0280161319545531e-206
+2,Isolation Forest,DeepLog belirteçli,306,1642,5.659674038032793e-201
+2,DeepLog belirteçsiz,DeepLog belirteçli,560,1991,2.413373579978088e-176
+2,Isolation Forest,PCA,153,2755,0.0
+3,PCA,DeepLog belirteçli,1528,233,8.695884361385789e-209
+3,Isolation Forest,DeepLog belirteçli,283,1474,2.708671653942802e-177
+3,DeepLog belirteçsiz,DeepLog belirteçli,486,2177,3.1136436082010613e-235
+3,Isolation Forest,PCA,149,2635,0.0
+4,PCA,DeepLog belirteçli,1634,265,2.574554023926345e-216
+4,Isolation Forest,DeepLog belirteçli,386,1492,2.0486832250010165e-143
+4,DeepLog belirteçsiz,DeepLog belirteçli,543,2415,2.412114029167437e-259
+4,Isolation Forest,PCA,160,2635,0.0

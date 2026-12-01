@@ -1,0 +1,10 @@
+Satır sayısı                     : 104,815
+Referans olay sayısı             : 19
+drain3 şablon (küme) sayısı      : 25
+Satır bazında gruplama doğruluğu : 0.9993
+Çoğunluk eşlemesiyle doğru satır : 1.0000
+Saflığı 1 olmayan küme sayısı    : 0
+Birden fazla kümeye bölünen referans olay: 3 (E10, E14, E7)
+Blok sayısı                      : 7,940
+Sayım vektörü referansla AYNI    : 7,940 (%100.00)
+Sayım vektörü farklı             : 0

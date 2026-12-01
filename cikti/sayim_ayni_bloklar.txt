@@ -1,0 +1,6 @@
+Tüm veride sayım vektörü bir normal bloğunkiyle aynı anomali: 320
+Tohum 0 test kümesinde bu tür anomali: 89
+  Isolation Forest    : 89 / 89 yakalandı
+  PCA                 : 89 / 89 yakalandı
+  DeepLog belirteçsiz : 81 / 89 yakalandı
+  DeepLog belirteçli  : 77 / 89 yakalandı
